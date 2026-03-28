@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini Hiring System</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Mini Hiring System</h1>
+
+    <!-- ================= PROFILE ================= -->
+    <div class="card">
+        <h2>Candidate Details</h2>
+
+        <!-- ONE ROW -->
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <input id="name" placeholder="Name">
+            <input id="skills" placeholder="Skills (comma separated)">
+            <input id="projects" type="number" placeholder="Projects">
+            <input id="cgpa" type="number" placeholder="CGPA">
+
+            <select id="domain">
+                <option value="web">Web</option>
+                <option value="ai">AI</option>
+                <option value="cybersecurity">Cybersecurity</option>
+                <option value="datascience">Data Science</option>
+            </select>
+        </div>
+
+        <!-- BIG TEXTAREA -->
+        <textarea id="answer" rows="4" placeholder="Tell about yourself"></textarea>
+
+        <button onclick="submitData()">Submit Profile</button>
+
+        <pre id="result"></pre>
+    </div>
+
+    <!-- ================= INTERVIEW ================= -->
+    <!-- IMPORTANT: THIS MUST EXIST -->
+    <div class="card" id="interviewSection" style="display:none;">
+
+        <h2>AI Interview</h2>
+
+        <button onclick="startInterview()">Start Interview</button>
+
+        <!-- QUESTIONS WILL LOAD HERE -->
+        <div id="questions" style="margin-top:20px;"></div>
+
+        <button onclick="submitInterview()">Submit Interview</button>
+
+        <!-- RESULT WILL SHOW HERE -->
+        <div id="interviewResult" style="margin-top:20px;"></div>
+
+    </div>
+
+    <!-- ================= LOGOUT ================= -->
+    <button class="logout" onclick="logout()">Logout</button>
+
+</div>
+
+<script src="../js/main.js"></script>
+<script src="../js/auth.js"></script>
+
+</body>
+</html>
